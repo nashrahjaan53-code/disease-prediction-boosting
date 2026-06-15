@@ -1,0 +1,4 @@
+,Accuracy (%),F1 Score,ROC-AUC,CV Accuracy,Train Time(s)
+XGBoost,77.27,0.6667,0.8370,74.43,0.17
+LightGBM,75.97,0.6337,0.8241,73.29,3.40
+CatBoost,74.68,0.6214,0.8265,77.20,0.53
